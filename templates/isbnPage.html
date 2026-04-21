@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<title>BookSaw - Free Book Store HTML CSS Template</title>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="author" content="">
+	<meta name="keywords" content="">
+	<meta name="description" content="">
+
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet"
+		integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+
+	<link rel="stylesheet" type="text/css" href="/static/homepageAssets/css/normalize.css">
+	<link rel="stylesheet" type="text/css" href="/static/homepageAssets/icomoon/icomoon.css">
+	<link rel="stylesheet" type="text/css" href="/static/homepageAssets/css/vendor.css">
+	<link rel="stylesheet" type="text/css" href="/static/homepageAssets/style.css">
+
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#header" tabindex="0">
+
+	<div id="header-wrap">
+
+<!--		<div class="top-content">-->
+<!--			<div class="container-fluid">-->
+<!--				<div class="row">-->
+<!--					<div class="col-md-6">-->
+<!--						<div class="social-links">-->
+<!--							<ul>-->
+<!--								<li>-->
+<!--									<a href="#"><i class="icon icon-facebook"></i></a>-->
+<!--								</li>-->
+<!--								<li>-->
+<!--									<a href="#"><i class="icon icon-twitter"></i></a>-->
+<!--								</li>-->
+<!--								<li>-->
+<!--									<a href="#"><i class="icon icon-youtube-play"></i></a>-->
+<!--								</li>-->
+<!--								<li>-->
+<!--									<a href="#"><i class="icon icon-behance-square"></i></a>-->
+<!--								</li>-->
+<!--							</ul>-->
+<!--						</div>&lt;!&ndash;social-links&ndash;&gt;-->
+<!--					</div>-->
+<!--					<div class="col-md-6">-->
+<!--						<div class="right-element">-->
+<!--							<a href="#" class="user-account for-buy"><i-->
+<!--									class="icon icon-user"></i><span>Account</span></a>-->
+<!--							<a href="#" class="cart for-buy"><i class="icon icon-clipboard"></i><span>Cart:(0-->
+<!--									$)</span></a>-->
+
+<!--							<div class="action-menu">-->
+
+<!--								<div class="search-bar">-->
+<!--									<a href="#" class="search-button search-toggle" data-selector="#header-wrap">-->
+<!--										<i class="icon icon-search"></i>-->
+<!--									</a>-->
+<!--									<form role="search" method="get" class="search-box">-->
+<!--										<input class="search-field text search-input" placeholder="Search"-->
+<!--											type="search">-->
+<!--									</form>-->
+<!--								</div>-->
+<!--							</div>-->
+
+<!--						</div>&lt;!&ndash;top-right&ndash;&gt;-->
+<!--					</div>-->
+
+<!--				</div>-->
+<!--			</div>-->
+<!--		</div>&lt;!&ndash;top-content&ndash;&gt;-->
+
+        <div class="menu-top py-0" style="background: rgb(162,147,100);">
+            <div class="container-fluid">
+                <div class="row align-items-center py-0">
+                    <div class="col-md-2">
+                    </div>
+                    <div class="col-md-10 text-end d-flex align-items-center py-0 justify-content-end">
+                        <span class="text-dark px-2 border-dark font-13 skip-main"><a href="#main-content" class="text-dark header-menu" title="Skip to main content"><i class="bx bx-skip-next-circle"></i> <span id="skiptoMainContent">Skip to main content</span></a></span>
+                        <span class="text-dark px-2 border-dark ">|</span>
+                        <span class="text-dark px-2 border-dark font-13" onclick="changeLang('mr')"><a href="#" id="languageToggle" class="text-dark header-menu" title="Marathi">Marathi</a></span>
+                        <span class="text-dark px-2 border-dark ">|</span>
+                        <span class="text-dark px-2 border-dark font-13" onclick="changeLang('en')"><a href="#" id="languageToggle" class="text-dark header-menu" title="English">English</a></span>
+                        <span class="text-dark px-2 border-dark font-13">|</span>
+
+                        <span class="text-dark px-2 border-dark font-13"><a href="#" onclick="fontDecrease();" class="text-dark header-menu" id="aPlus" title="A-">A-</a></span>
+                        <span class="text-dark px-2 border-dark font-13">|</span>
+
+                        <span class="text-dark px-2 border-dark font-13"><a href="#" onclick="fontNormal();" class="text-dark header-menu" id="a" title="A">A</a></span>
+                        <span class="text-dark px-2 border-dark font-13">|</span>
+                        <span class=" px-1 border-dark font-13"><a href="#" onclick="fontIncrease();" class="text-dark header-menu" id="aMinus" title="A+">A+</a></span>
+                        <!-- <span class="bg-primary border-radius-none text-white font-12 p-2">lang.news2<img src="https://cpetp.trti-maha.in/assets/img/new.gif" alt="important Notice"></span> -->
+                        <!-- <a href="#"><span class="bg-success border-radius-none text-dark font-12 ms-2 btn p-2 btn-sm ">Admin Login</span></a> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+		<header id="header" style="background: url('/static/homepageAssets/warliBG.jpg') center center / cover no-repeat; overflow: hidden; padding: 10px 0;">
+            <div class="container-fluid">
+                <div class="d-flex justify-content-between align-items-center">
+
+                    <!-- Left: Logo + Text -->
+                    <div class="d-flex align-items-center">
+                        <img src="/static/homepageAssets/trti-logo.png" alt="logo" style="height: 110px;">
+                        <p class="font-13 mb-0 font-bold trti-text ms-1 trti-title">Tribal Research & Training Institute, Pune. <br>Government of Maharashtra</p>
+                    </div>
+
+                    <!-- Center: Background element, just for layout balance -->
+                    <div class="d-none d-md-block text-center flex-grow-1">
+                        <img src="/static/homepageAssets/mainLogo.png" alt="logo" style="height: 60px;">
+                    </div>
+
+                    <!-- Right: Two icons/images -->
+                    <div class="d-flex align-items-center">
+                        <img src="https://cpetp.trti-maha.in/assets/img/emblem_logo.svg" alt="Icon 1" style="height: 100px;" class="me-2">
+                        <img src="/static/homepageAssets/maha-shasn.png" alt="Icon 2" style="height: 100px;">
+                    </div>
+
+                </div>
+            </div>
+        </header>
+
+
+        <div class="menu-top py-0" style="background: rgb(228,176,12);">
+            <div class="container-fluid">
+                <nav class="d-flex flex-wrap justify-content-center">
+                    <ul class="nav">
+                        <li class="nav-item mx-2">
+                            <a class="nav-link text-white active" aria-current="page" href="/" id="home">Home</a>
+                        </li>
+                        <li class="nav-item mx-2">
+                            <a class="nav-link text-white" href="/about_us" id="about">About Us</a>
+                        </li>
+
+                        <li class="nav-item dropdown mx-2">
+                            <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" id="candidateInfo">Popular Books</a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a href="#" class="dropdown-item">Schedule</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="/tentativeSchedule">Tentative Schedule of Physical Training Cum Coaching</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item mx-2">
+                            <a class="nav-link text-white" href="/latestUpdate" id="latestUpdate">Latest Update</a>
+                        </li>
+                        <li class="nav-item mx-2">
+                            <a class="nav-link text-white" href="/isbnPage" id="gr">Search & Filter</a>
+                        </li>
+                        <li class="nav-item mx-2">
+                            <a class="nav-link text-white" href="/contactUs" id="contact">Contact Us</a>
+                        </li>
+                        <li class="nav-item mx-2">
+                            <a class="nav-link text-white" href="/adminLogin" id="adminLogin">Admin Login</a>
+                        </li>
+<!--                        <li class="nav-item mx-2">-->
+<!--                            <a class="nav-link text-white" href="/candidateLogin" id="candidateLogin">Candidate Login-->
+<!--                                <img src="https://cpetp.trti-maha.in/assets/img/new.gif" alt="important Notice">-->
+<!--                            </a>-->
+<!--                        </li>-->
+                    </ul>
+                </nav>
+            </div>
+        </div>
+
+
+	</div><!--header-wrap-->
+
+    <div class="container mt-5">
+        <h2 class="mb-4">📚 AI-Powered Book Summary Tool</h2>
+
+        <form action="/isbnPage" method="POST" enctype="multipart/form-data">
+            <div class="mb-3">
+                <label for="isbn" class="form-label">Enter ISBN (Optional):</label>
+                <input type="text" class="form-control" id="isbn" name="isbn" placeholder="e.g., 9780140449266">
+            </div>
+
+            <div class="mb-3">
+                <label for="image" class="form-label">Or Upload Book Page Image (Fallback for OCR):</label>
+				<input class="form-control" type="file" id="upload_file" name="upload_file" accept=".jpg,.jpeg,.png">
+
+            </div>
+
+            <button type="submit" class="btn btn-primary">Get Summary</button>
+        </form>
+    </div>
+
+
+<footer id="footer">
+		<div class="container">
+			<div class="row">
+
+				<div class="col-md-4">
+
+					<div class="footer-item">
+						<div class="company-brand">
+							<img src="/static/homepageAssets/mainLogo.png" alt="logo" class="footer-logo">
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sagittis sed ptibus liberolectus
+								nonet psryroin. Amet sed lorem posuere sit iaculis amet, ac urna. Adipiscing fames
+								semper erat ac in suspendisse iaculis.</p>
+						</div>
+					</div>
+
+				</div>
+
+				<div class="col-md-2">
+
+					<div class="footer-menu">
+						<h5>About Us</h5>
+						<ul class="menu-list">
+							<li class="menu-item">
+								<a href="#">vision</a>
+							</li>
+							<li class="menu-item">
+								<a href="#">articles </a>
+							</li>
+							<li class="menu-item">
+								<a href="#">careers</a>
+							</li>
+							<li class="menu-item">
+								<a href="#">service terms</a>
+							</li>
+							<li class="menu-item">
+								<a href="#">donate</a>
+							</li>
+						</ul>
+					</div>
+
+				</div>
+				<div class="col-md-2">
+
+					<div class="footer-menu">
+						<h5>Discover</h5>
+						<ul class="menu-list">
+							<li class="menu-item">
+								<a href="#">Home</a>
+							</li>
+							<li class="menu-item">
+								<a href="#">Books</a>
+							</li>
+							<li class="menu-item">
+								<a href="#">Authors</a>
+							</li>
+							<li class="menu-item">
+								<a href="#">Subjects</a>
+							</li>
+							<li class="menu-item">
+								<a href="#">Advanced Search</a>
+							</li>
+						</ul>
+					</div>
+
+				</div>
+				<div class="col-md-2">
+
+					<div class="footer-menu">
+						<h5>My account</h5>
+						<ul class="menu-list">
+							<li class="menu-item">
+								<a href="#">Sign In</a>
+							</li>
+							<li class="menu-item">
+								<a href="#">View Cart</a>
+							</li>
+							<li class="menu-item">
+								<a href="#">My Wishtlist</a>
+							</li>
+							<li class="menu-item">
+								<a href="#">Track My Order</a>
+							</li>
+						</ul>
+					</div>
+
+				</div>
+				<div class="col-md-2">
+
+					<div class="footer-menu">
+						<h5>Help</h5>
+						<ul class="menu-list">
+							<li class="menu-item">
+								<a href="#">Help center</a>
+							</li>
+							<li class="menu-item">
+								<a href="#">Report a problem</a>
+							</li>
+							<li class="menu-item">
+								<a href="#">Suggesting edits</a>
+							</li>
+							<li class="menu-item">
+								<a href="#">Contact us</a>
+							</li>
+						</ul>
+					</div>
+
+				</div>
+
+			</div>
+			<!-- / row -->
+
+		</div>
+	</footer>
+
+	<div id="footer-bottom">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+
+					<div class="copyright">
+						<div class="row">
+
+							<div class="col-md-6">
+								<p>© 2022 All rights reserved. Free HTML Template by <a
+										href="https://www.templatesjungle.com/" target="_blank">TemplatesJungle</a></p>
+							</div>
+
+							<div class="col-md-6">
+								<div class="social-links align-right">
+									<ul>
+										<li>
+											<a href="#"><i class="icon icon-facebook"></i></a>
+										</li>
+										<li>
+											<a href="#"><i class="icon icon-twitter"></i></a>
+										</li>
+										<li>
+											<a href="#"><i class="icon icon-youtube-play"></i></a>
+										</li>
+										<li>
+											<a href="#"><i class="icon icon-behance-square"></i></a>
+										</li>
+									</ul>
+								</div>
+							</div>
+
+						</div>
+					</div><!--grid-->
+
+				</div><!--footer-bottom-content-->
+			</div>
+		</div>
+	</div>
+
+	<script src="/static/homepageAssets/js/jquery-1.11.0.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"
+		integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm"
+		crossorigin="anonymous"></script>
+	<script src="/static/homepageAssets/js/plugins.js"></script>
+	<script src="/static/homepageAssets/js/script.js"></script>
+
+</body>
+
+</html>
